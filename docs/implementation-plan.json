@@ -1,0 +1,41 @@
+{
+  "project": "Task Management System",
+  "phases": [
+    {
+      "name": "Phase 1: Initialization",
+      "priority": "P0",
+      "status": "Completed",
+      "tasks": ["Structure", "Docs", "Express setup"]
+    },
+    {
+      "name": "Phase 2: Backend API",
+      "priority": "P0",
+      "status": "Completed",
+      "tasks": ["SQLite", "CRUD Endpoints", "CORS"]
+    },
+    {
+      "name": "Phase 3: Frontend Core",
+      "priority": "P0",
+      "status": "Completed",
+      "tasks": ["React Components", "API Interation"]
+    },
+    {
+      "name": "Phase 4: Advanced Frontend",
+      "priority": "P1",
+      "status": "Completed",
+      "tasks": ["Edit/Delete", "Priority", "Due Date"]
+    },
+    {
+      "name": "Phase 5: Polish & UX",
+      "priority": "P2",
+      "status": "Completed",
+      "tasks": ["Filter", "Sort", "Reminders"]
+    },
+    {
+      "name": "Phase 6: Hotfixes & Port Change",
+      "priority": "P1",
+      "status": "Completed",
+      "tasks": ["Bypass Browser Cache", "Switch API Port to 5001"]
+    }
+  ]
+}
